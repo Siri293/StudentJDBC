@@ -31,7 +31,7 @@ public class StudentForm extends JFrame implements ActionListener {
     // ✏️  Change these to match your MySQL setup
     private static final String DB_URL  = "jdbc:mysql://localhost:3306/school_db";
     private static final String DB_USER = "root";
-    private static final String DB_PASS = "root293";   // ← update this
+    private static final String DB_PASS = "YOUR_PASSWORD";   // ← update this
 
     // ── Constructor: build the GUI ───────────────────────────
     public StudentForm() {
